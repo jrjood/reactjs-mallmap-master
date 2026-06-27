@@ -44,7 +44,7 @@ export function generateUnitPdf(unit: MallUnit): void {
   doc.setFont('helvetica', 'normal');
 
   const rows: Array<[string, string]> = [
-    ['Floor', unit.floorId.replace(/^\w/, (c) => c.toUpperCase())],
+    ['Floor', unit.floorLabel],
     ['Type', unit.type],
     ['Area', `${unit.area} sqm`],
     ['Frontage', unit.frontage],

@@ -1,5 +1,5 @@
 export type UnitStatus = 'available' | 'reserved' | 'sold';
-export type UnitType = 'Retail' | 'F&B' | 'Clinic' | 'Office' | 'Kiosk';
+export type UnitType = 'Retail' | 'F&B' | 'Clinic' | 'Office' | 'Kiosk' | 'Commercial' | 'Medical';
 export type ViewerMode = '3d' | 'unit-types' | 'floor' | '2d';
 
 export interface MallUnit {
