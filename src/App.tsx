@@ -6,7 +6,6 @@ import { BarChart3, GitCompare, Heart, Settings, X } from 'lucide-react';
 import AvailabilityMatrixView from './components/AvailabilityMatrixView';
 import CompareDrawer from './components/CompareDrawer';
 import FloorView from './components/FloorView';
-import LeadForm from './components/LeadForm';
 import MatrixUnitDrawer from './components/MatrixUnitDrawer';
 import ThreeDView from './components/ThreeDView';
 import TypeDetailPage from './components/TypeDetailPage';
@@ -452,18 +451,6 @@ export default function App() {
         }}
         onOpenDetail={openUnit}
       />
-
-      <section id='lead-form' className='mx-auto max-w-2xl px-4 pb-16 pt-8'>
-        <div className='rounded-lg border border-gray-200 bg-white p-6 shadow-sm'>
-          <h2 className='text-xl font-bold'>Request details</h2>
-          <p className='mt-1 text-sm text-neutral-500'>
-            Demo lead form. Production would connect this to CRM or WhatsApp.
-          </p>
-          <div className='mt-5'>
-            <LeadForm presetUnit={leadUnitCode} key={leadUnitCode} />
-          </div>
-        </div>
-      </section>
 
       <CompareDrawer
         open={showCompare}
