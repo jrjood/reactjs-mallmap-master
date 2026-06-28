@@ -173,9 +173,11 @@ export function FilterRail({
               className='mt-1 w-full rounded-md border border-gray-200 bg-white px-3 py-2 text-sm normal-case text-neutral-900 outline-none focus:border-neutral-900'
             >
               <option value='all'>All types</option>
+              <option value='Commercial'>Commercial</option>
               <option value='Retail'>Retail</option>
               <option value='F&B'>F&B</option>
               <option value='Clinic'>Clinic</option>
+              <option value='Medical'>Medical</option>
               <option value='Office'>Office</option>
               <option value='Kiosk'>Kiosk</option>
             </select>

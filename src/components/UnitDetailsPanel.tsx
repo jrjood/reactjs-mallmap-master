@@ -29,11 +29,10 @@ interface Props {
 }
 
 const FLOOR_NAMES: Record<string, string> = {
-  basement: 'Basement',
   ground: 'Ground Floor',
   first: 'First Floor',
   second: 'Second Floor',
-  roof: 'Roof / F&B Terrace',
+  third: 'Third Floor',
 };
 
 const HOTSPOTS = [
